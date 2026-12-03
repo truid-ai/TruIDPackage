@@ -20,6 +20,6 @@ let package = Package(
     targets: [
         // Targets are the basic building blocks of a package. A target can define a module or a test suite.
         // Targets can depend on other targets in this package, and on products in packages this package depends on
-        .binaryTarget(name: "TruID", url: "https://github.com/truid-ai/TruIDPackage/releases/download/newui-forTest-0.0.9/TruID.xcframework.zip", checksum: "a2b45b753f3c33c45c584b82200bef7618f65ffb73a150ec9dcadb49aafe0aad")
+        .binaryTarget(name: "TruID", url: "https://github.com/truid-ai/TruIDPackage/releases/download/newui-forTest-0.1.0/TruID.xcframework.zip", checksum: "17f16c9a7e3bb6a853225ae4528fbf44b1b03ebfbc34437cd2465c3b219a59b8")
     ]
 )
